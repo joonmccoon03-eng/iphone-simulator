@@ -1,5 +1,7 @@
 # IOS simu
 
+## ▶ [Play IOS simu](https://muse.ai/s/iphone-simulator-xgxz6xoyxr2xlpxcxy/dEc51AyCaPImnl6MOqyee7a6h7niSQCIlHApnORT3MY)
+
 An iOS-style iPhone simulator made by Jasper with Muse.
 
 Play it here: https://muse.ai/s/iphone-simulator-xgxz6xoyxr2xlpxcxy/dEc51AyCaPImnl6MOqyee7a6h7niSQCIlHApnORT3MY
